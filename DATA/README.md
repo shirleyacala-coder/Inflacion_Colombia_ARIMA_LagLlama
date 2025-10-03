@@ -1,2 +1,2 @@
-raw/: datos brutos  
-processed/: datos limpios
+-raw/: datos brutos  
+-processed/: datos limpios
